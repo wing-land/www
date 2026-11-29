@@ -1,0 +1,31 @@
+{
+  "accounts": {
+    "x": {
+      "icon": "x",
+      "handle": "@snmyyz",
+      "url": "https://x.com/snmyyz"
+    },
+    "instagram": {
+      "icon": "instagram",
+      "handle": "@snmyyz",
+      "url": "https://www.instagram.com/snmyyz/"
+    },
+    "github": {
+      "icon": "github",
+      "handle": "@wing-land",
+      "url": "https://github.com/wing-land"
+    },
+    "vrchat": {
+      "icon": "vrchat",
+      "handle": "wingland",
+      "url": "https://vrchat.com/home/user/usr_1508e241-730a-49fe-94cc-4ee0c58f0584"
+    },
+    "misskey": {
+      "icon": "misskey",
+      "handle": "@r@virtualkemomimi.net",
+      "url": "https://virtualkemomimi.net/@r"
+    }
+  },
+  "home": ["x", "instagram", "github", "vrchat", "misskey"],
+  "profile": ["x", "instagram", "github", "vrchat", "misskey"]
+}

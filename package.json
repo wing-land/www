@@ -1,0 +1,45 @@
+{
+  "name": "@wing-land/www",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": "24.x",
+    "pnpm": "12.x"
+  },
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "typecheck": "nuxt typecheck",
+    "lint": "eslint . --max-warnings=0 && stylelint \"app/**/*.{vue,css,scss}\" --max-warnings 0",
+    "lint:styles": "stylelint \"app/**/*.{vue,css,scss}\" --max-warnings 0",
+    "format": "prettier --write \"app/**/*.{vue,ts,js,mjs,css,scss,json}\" \"scripts/**/*.{ts,js,mjs}\" \"tests/**/*.{ts,js,mjs}\" \"*.{ts,js,mjs,json}\"",
+    "format:check": "prettier --check \"app/**/*.{vue,ts,js,mjs,css,scss,json}\" \"scripts/**/*.{ts,js,mjs}\" \"tests/**/*.{ts,js,mjs}\" \"*.{ts,js,mjs,json}\"",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@nuxt/content": "^3.17.0",
+    "@nuxt/image": "^2.2.1",
+    "@wing-land/ui": "0.5.0",
+    "better-sqlite3": "^13.2.0",
+    "nuxt": "^4.6.4",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.1",
+    "yaml": "2.9.1"
+  },
+  "devDependencies": {
+    "@nuxt/eslint": "^1.17.0",
+    "@playwright/test": "^1.65.1",
+    "eslint": "^10.15.0",
+    "postcss-html": "^2.0.1",
+    "postcss-scss": "^4.0.9",
+    "prettier": "^3.10.1",
+    "sass-embedded": "^1.108.2",
+    "stylelint": "^18.1.0",
+    "stylelint-config-recommended-scss": "^18.0.0",
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.3.14"
+  }
+}

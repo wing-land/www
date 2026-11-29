@@ -1,0 +1,12 @@
+node_modules/
+.nuxt/
+.output/
+.data/
+.cache/
+.vercel/
+.pnpm-store/
+.playwright-mcp/
+playwright-report/
+test-results/
+coverage/
+pnpm-lock.yaml

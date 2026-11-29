@@ -1,0 +1,19 @@
+name: wing
+alias: (wingland)
+avatar:
+  src: /images/profile/avatar.webp
+  alt: Portrait of wing's VRChat avatar
+history:
+  - date: 2006-06-13
+    title: 長野県で生まれる
+  - date: 2025-03
+    title: 開成高等学校 卒業
+    description: 生徒会中央執行委員会、生徒議会などで活動
+  - date: 2025-04
+    title: 慶應義塾大学 環境情報学部 入学
+    description: 研究グループ rgroot に所属
+  - date: 2025-08
+    title: セキュリティ・キャンプ 2025 全国大会 修了
+    description: X1 (IoT・組み込み機器のリバースエンジニアリング) ゼミに参加
+  - date: 2026-04
+    title: 慶應義塾大学公認団体 SVRC 役員に選出
